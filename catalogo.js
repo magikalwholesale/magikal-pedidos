@@ -39,7 +39,8 @@ const catalogo = {
       "CIRUELA",
       "AZUL CLARO",
       "ROSADO",
-      "MORADO"
+      "MORADO",
+      "GRIS"
     ],
     "iPhone 14": [
       "NEGRO",
@@ -48,12 +49,14 @@ const catalogo = {
       "CIRUELA",
       "AZUL CLARO",
       "ROSADO",
-      "MORADO"
+      "MORADO",
+      "GRIS"
     ],
     "iPhone 13 Pro": [
       "NEGRO",
       "CLEAR",
-      "AZUL OSCURO"
+      "AZUL OSCURO",
+      "GRIS"
     ],
     "iPhone 13 Pro Max": [
       "NEGRO",
@@ -63,12 +66,14 @@ const catalogo = {
       "CIRUELA",
       "AZUL CLARO",
       "ROSADO",
-      "GRIS"
+      "GRIS",
+      "MORADO"
     ],
     "iPhone 14 Pro": [
       "NEGRO",
       "CLEAR",
-      "AZUL OSCURO"
+      "AZUL OSCURO",
+      "GRIS"
     ],
     "iPhone 14 Plus": [
       "NEGRO",
@@ -95,7 +100,13 @@ const catalogo = {
     "iPhone 14 Pro Max": [
       "NEGRO",
       "ROSADO",
-      "MORADO"
+      "MORADO",
+      "CLEAR",
+      "AZUL OSCURO",
+      "VERDE",
+      "CIRUELA",
+      "AZUL CLARO",
+      "GRIS"
     ],
     "iPhone 15": [
       "NEGRO",
@@ -185,7 +196,9 @@ const catalogo = {
     ],
     "iPhone 17 Air": [
       "NEGRO",
-      "CLEAR"
+      "CLEAR",
+      "AZUL OSCURO",
+      "GRIS"
     ],
     "iPhone 17 Pro": [
       "NEGRO",
@@ -205,7 +218,9 @@ const catalogo = {
       "CIRUELA",
       "AZUL CLARO",
       "ROSADO",
-      "GRIS"
+      "GRIS",
+      "BURGUNDY",
+      "MORADO"
     ],
     "iPhone 17 Pro Max": [
       "NEGRO",
@@ -213,7 +228,10 @@ const catalogo = {
       "VERDE",
       "AZUL CLARO",
       "ROSADO",
-      "GRIS"
+      "GRIS",
+      "AZUL OSCURO",
+      "CIRUELA",
+      "MORADO"
     ],
     "iPhone 18 Pro Max": [
       "NEGRO",
@@ -315,6 +333,13 @@ const catalogo = {
       "ROSADO",
       "MORADO",
       "GRIS"
+    ],
+    "iPhone 18 DUO": [
+      "NEGRO",
+      "CLEAR",
+      "AZUL OSCURO",
+      "BURGUNDY",
+      "ROSADO"
     ]
   },
   "Mate": {
@@ -338,7 +363,9 @@ const catalogo = {
       "CLEAR",
       "MAMEY",
       "VERDE",
-      "ROSADO"
+      "ROSADO",
+      "AZUL OSCURO",
+      "GRIS"
     ],
     "iPhone 14 Pro": [
       "NEGRO",
@@ -362,14 +389,16 @@ const catalogo = {
       "CLEAR",
       "AZUL OSCURO",
       "ROSADO",
-      "MORADO"
+      "MORADO",
+      "GRIS"
     ],
     "iPhone 15 Plus": [
       "NEGRO",
       "CLEAR",
       "AZUL OSCURO",
       "ROSADO",
-      "MORADO"
+      "MORADO",
+      "GRIS"
     ],
     "iPhone 14 Pro Max": [
       "NEGRO",
@@ -382,7 +411,10 @@ const catalogo = {
       "VERDE",
       "ROSADO",
       "AZUL OSCURO",
-      "MORADO"
+      "MORADO",
+      "NEGRO",
+      "CLEAR",
+      "GRIS"
     ],
     "iPhone 16": [
       "NEGRO",
@@ -397,21 +429,26 @@ const catalogo = {
     ],
     "iPhone 17e": [
       "CLEAR",
-      "ROSADO"
+      "ROSADO",
+      "NEGRO",
+      "AZUL OSCURO",
+      "GRIS"
     ],
     "iPhone 16 Plus": [
       "NEGRO",
       "GRIS",
       "ROSADO",
       "AZUL OSCURO",
-      "MORADO"
+      "MORADO",
+      "CLEAR"
     ],
     "iPhone 16 Pro Max": [
       "AZUL OSCURO",
       "ROSADO",
       "NEGRO",
       "MORADO",
-      "GRIS"
+      "GRIS",
+      "CLEAR"
     ],
     "iPhone 17": [
       "NEGRO",
@@ -441,21 +478,30 @@ const catalogo = {
       "MAMEY",
       "AZUL OSCURO",
       "GRIS",
-      "ROSADO"
+      "ROSADO",
+      "AZUL CLARO",
+      "BURGUNDY",
+      "VERDE"
     ],
     "iPhone 17 Pro Max": [
       "MAMEY",
       "AZUL OSCURO",
       "AZUL CLARO",
       "GRIS",
-      "ROSADO"
+      "ROSADO",
+      "NEGRO",
+      "CLEAR"
     ],
     "iPhone 18 Pro Max": [
       "MAMEY",
       "AZUL OSCURO",
       "AZUL CLARO",
       "GRIS",
-      "ROSADO"
+      "ROSADO",
+      "NEGRO",
+      "CLEAR",
+      "BURGUNDY",
+      "VERDE"
     ],
     "Samsung A57": [
       "NEGRO",
@@ -467,21 +513,24 @@ const catalogo = {
       "CLEAR",
       "AZUL OSCURO",
       "ROSADO",
-      "MORADO"
+      "MORADO",
+      "GRIS"
     ],
     "Samsung S24 Ultra": [
       "NEGRO",
       "CLEAR",
       "AZUL OSCURO",
       "ROSADO",
-      "MORADO"
+      "MORADO",
+      "GRIS"
     ],
     "Samsung S25 Ultra": [
       "NEGRO",
       "CLEAR",
       "AZUL OSCURO",
       "ROSADO",
-      "MORADO"
+      "MORADO",
+      "GRIS"
     ],
     "Samsung S24 FE": [
       "NEGRO",
@@ -557,6 +606,14 @@ const catalogo = {
       "AZUL OSCURO",
       "GRIS",
       "ROSADO"
+    ],
+    "Samsung S25": [
+      "NEGRO",
+      "CLEAR",
+      "AZUL OSCURO"
+    ],
+    "Samsung S25 Plus": [
+      "NEGRO"
     ]
   }
 };
